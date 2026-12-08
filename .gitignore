@@ -1,0 +1,7 @@
+# Logs e saidas temporarias do Medusa
+*.log
+medusa-output.txt
+
+# Wordlists pesadas (nao versionar)
+rockyou.txt
+custom.txt
